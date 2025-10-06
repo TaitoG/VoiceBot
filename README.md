@@ -4,11 +4,11 @@ A Telegram bot that lets you convert audio or video files into voice messages or
 
 ## Features
 
-✅ Convert MP3 / M4A / MP4 / other audio/video files to Telegram voice/video messages
-✅ Optional trimming (e.g., 00:10 - 00:40) before sending
-✅ Inline mode — instantly send saved voice messages via @YourBotName
-✅ Admin-only panel for adding, editing, and deleting saved messages
-✅ Stores message info in SQLite
+✅ Convert MP3 / M4A / MP4 / other audio/video files to Telegram voice/video messages  
+✅ Optional trimming (e.g., 00:10 - 00:40) before sending  
+✅ Inline mode — instantly send saved voice messages via @YourBotName  
+✅ Admin-only panel for adding, editing, and deleting saved messages  
+✅ Stores message info in SQLite  
 ✅ Clean async implementation using python-telegram-bot 22+
 
 
@@ -58,13 +58,13 @@ and the bot will show saved voice or video messages matching the title.
 
 ## Project Structure
 
-VoiceBot/
-├── converter.py        # Handles ffmpeg conversion logic
-├── database.py         # SQLite helper functions
-├── handlers.py         # Telegram command and message handlers
-├── main.py             # Main entry point
-├── requirements.txt    # Python dependencies
-└── README.md           # This file
+VoiceBot/  
+├─ converter.py        # Handles ffmpeg conversion logic  
+├─ database.py         # SQLite helper functions  
+├─ handlers.py         # Telegram command and message handlers  
+├─ main.py             # Main entry point  
+├─ requirements.txt    # Python dependencies  
+└─ README.md           # This file
 
 
 ## License
